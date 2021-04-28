@@ -1,7 +1,7 @@
 Welcome to the Simple-Server-Manager wiki!
 
 # Getting started with SSM
-### Roadmap
+### [Roadmap](https://github.com/Rarisma/Simple-Server-Manager/wiki/Roadmap)
 
 
 # Contributing to SSM
