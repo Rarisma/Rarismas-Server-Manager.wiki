@@ -1,8 +1,6 @@
-Welcome to the Simple-Server-Manager wiki!
+Welcome to the RSM wiki!
 
-# Getting started with SSM
-### [Roadmap](https://github.com/Rarisma/Simple-Server-Manager/wiki/Roadmap)
+RSM isn't a complex application and doesn't have any hidden features, everything is contained within RSM and should be straight forward to use
+If you have trouble using it, then [join the discord here](https://discord.gg/bXeJYxemy4) and ask your question there.
 
-
-# Contributing to SSM
- ### Understanding SSM
+If you are developer/contributor then RSM requires .NET5 and uses Project Reunion, it also relies on LibRarisma 2.0 or Higher and mono.nat
