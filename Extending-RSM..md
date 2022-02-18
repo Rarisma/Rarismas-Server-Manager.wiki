@@ -60,7 +60,8 @@ which specifies that variant, a variant should a be a single type of server such
 ```        <Variant>
 			<VariantName>Vanilla</VariantName>
 			<VariantDescription>Vanilla servers for the Vanilla experience, Some servers use paper. </VariantDescription>
-			<QuickCommands></QuickCommands>
+			<QuickCommands></QuickCommands>```
+
 These are all straight forward besides the QuickCommands.
 QuickCommands are Auto suggested commands, and should be separated by commas, you may leave them empty if you wish.
 
